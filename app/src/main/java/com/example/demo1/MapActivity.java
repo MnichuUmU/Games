@@ -35,10 +35,10 @@ public class MapActivity extends AppCompatActivity {
 
         MapView mapView = findViewById(R.id.mapView);
         mapView.setOnLevelClickListener(level -> {
-            Toast.makeText(this, "Level: " + level, Toast.LENGTH_SHORT).show();
-            //Intent intent = new Intent(this, LevelActivity.class);
-            //intent.putExtra("level", level);
-            //startActivity(intent);
+            Intent i = new Intent(this, BattleActivity.class);
+            i.putExtra("levelId", lvlId);
+            i.putExtra("encounterIndex", lvlId);
+            startActivity(i);;
         });
 
         //UI
