@@ -31,7 +31,6 @@ public class BattleActivity extends AppCompatActivity {
         buttonBar = findViewById(R.id.buttonBar);
         tvLog     = findViewById(R.id.tvLog);
 
-        -
         int levelId = getIntent().getIntExtra("levelId", 1);
         int encIdx  = getIntent().getIntExtra("encounterIndex", -1);
 
