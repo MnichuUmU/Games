@@ -1,0 +1,13 @@
+{
+  "levels": [
+    {
+      "levelId": 1,
+      "name": "Ruiny",
+      "background": "bg_ruins",
+      "encounters": [
+        { "enemies": [ {"characterId": 3, "level": 5}, {"characterId": 3, "level": 5}, {"characterId": 7, "level": 6} ] },
+        { "enemies": [ {"characterId": 7, "level": 7} ] }
+      ]
+    }
+  ]
+}

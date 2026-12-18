@@ -1,0 +1,44 @@
+small spell:
+scare - evade up
+tempt - attack up
+pleh - heal 
+prepare  - def up
+light up - fire
+breeze - ice
+puff - wind
+scratch - telekinetic
+drain emotion - soul
+curse - dark
+
+
+mid spell:
+frighten - evade up 
+flirt - attack up
+leah- heal
+plan - def up
+ignite - fire
+blast - wind
+choke - telekinetic
+drain soul - soul
+hate - dakr
+
+big spell:
+terrify - evade up
+entice  attack up
+Laeh lluf - heal
+adapt - def up
+inferno - fire
+tornado/storm - wind
+trow - telekinetic
+steal soul - soul
+despise - dark
+
+mega/special spell:
+Sulfur - fire and wind
+Merucy - wind and ice
+Salt - soul and ice
+
+"Dominate" - all buffs up
+"Stand up" - full heal
+Repulse - dark
+Crush - telekinetic
